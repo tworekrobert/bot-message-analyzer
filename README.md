@@ -203,7 +203,7 @@ Model output can differ between runs, models and prompt versions. The committed 
 | `model` | Gemini model name. Required. | none |
 | `batchSize` | Turns per request, 1 to 50. | 15 |
 | `requestDelayMs` | Pause before every request after the first, in milliseconds. Raise it if you hit rate limits. | 4500 |
-| `maxRetries` | Retries on HTTP 429, 503 and network errors, 0 to 10. Waits 1, 2, 4, 8 s, or the `Retry-After` value when the API sends one. | 4 |
+| `maxRetries` | Retries on HTTP 429, 503 and network errors, 0 to 10. Waits 1, 2, 4, 8 s, or the `Retry-After` value when the API sends one, capped at 120 s. | 4 |
 | `fallbackPhrases` | Case-insensitive phrases your bot uses when it does not understand. A bot reply containing one is always `NotUnderstood`. | the three above |
 
 Use the phrases your own bot actually says, otherwise the rule pass has nothing to match and every verdict comes from the model.
