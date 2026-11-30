@@ -267,7 +267,7 @@ The cache key is a hash of the prompt text, the model name and the redacted turn
 ## Limitations and privacy
 
 - Conversation text is sent to the Gemini API. Do not use real logs with sensitive content unless you are allowed to share them with a third-party API, and check the data-use terms of your API plan first.
-- Redaction is regex based. It replaces emails with `[email]`, phone numbers with `[phone]` and other digit sequences of seven or more with `[number]`. It does not remove names or other free-text details.
+- Redaction is regex based. It replaces emails with `[email]`, phone numbers with `[phone]` and other digit sequences of seven or more with `[number]`. Dates such as `2026-11-09` or `14.11.2026` are left as they are. It does not remove names or other free-text details.
 - Topic labels come from a language model. Related problems are sometimes split across several labels, and results vary between models and prompt versions.
 - Each turn is judged on its own, with only the one bot reply that followed it. Context from earlier in a long conversation is not used.
 - The `generateContent` endpoint used here is marked as legacy in Google's documentation. Model availability for new API users changes: if a model is rejected, the run stops and prints the message from the API.
