@@ -4,11 +4,11 @@
 
 **Console tool that finds the questions a chatbot or voicebot cannot answer.**
 
-A **C# / .NET 8** command-line tool that reads conversation logs, judges every customer turn with fixed rules and the Gemini API, groups the failures by topic and writes a ranked list of gaps with phrases to use as retraining input.
+A **C# / .NET 10** command-line tool that reads conversation logs, judges every customer turn with fixed rules and the Gemini API, groups the failures by topic and writes a ranked list of gaps with phrases to use as retraining input.
 
 <br />
 
-![.NET](https://img.shields.io/badge/.NET-8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-generateContent-4285F4?style=for-the-badge)
 [![ci](https://img.shields.io/github/actions/workflow/status/tworekrobert/bot-message-analyzer/ci.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/tworekrobert/bot-message-analyzer/actions/workflows/ci.yml)
 
@@ -88,7 +88,7 @@ All three come from a real run on the synthetic sample in `samples/`, answered f
 
 ## Requirements
 
-- .NET 8 SDK
+- .NET 10 SDK
 - A Gemini API key, only for turns that are not already in the cache
 
 ---
